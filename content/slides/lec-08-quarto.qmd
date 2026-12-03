@@ -568,7 +568,7 @@ Photo by [Sincerely Media](https://unsplash.com/@sincerelymedia) on [unsplash.co
 ## Zotero setup guide
 
 - Not teaching how to use Zotero, but encourage you to learn and use it.
-- Prepared a setup guide: [{{< var course.site >}}/guide/#zotero-reference-management]({{< var course.site >}}/guide/#zotero-reference-management)
+- Prepared a setup guide: [{{< var course.site >}}content/guide/#zotero-reference-management]({{< var course.site >}}content/guide/#zotero-reference-management)
 
 ## Scholarly Articles in Quarto
 
@@ -659,7 +659,7 @@ knitr::include_graphics("img/lec-08/screenshot-gh-pages.png")
 
 ## Course Guide
 
-- Steps for publishing the capstone project report are described in the [course guide]({{< var course.site >}}/guide/#publish-to-github-pages)
+- Steps for publishing the capstone project report are described in the [course guide]({{< var course.site >}}content/guide/#publish-to-github-pages)
 
 ## Take a break
 
