@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>Module 2 – data science for openwashdata</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -35,10 +41,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-bd5625f23cebf6722bdc04305c09f978.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-a85cb1746215227068200cc235eba86b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -86,7 +92,8 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header">
       <a href="../../index.html" class="sidebar-logo-link">
-      <img src="../../img/OWD-logo-20.png" alt="openwashdata logo." class="sidebar-logo py-0 d-lg-inline d-none">
+      <img src="../../img/OWD-logo-20.png" alt="openwashdata logo." class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../img/OWD-logo-20.png" alt="openwashdata logo." class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       <div class="sidebar-tools-main">
     <a href="https://github.com/ds4owd-002" title="GitHub organization" class="quarto-navigation-tool px-1" aria-label="GitHub organization"><i class="bi bi-github"></i></a>
@@ -345,12 +352,12 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives"><i class="fa-solid fa-bullseye" aria-label="bullseye"></i> Learning Objectives</a></li>
-  <li><a href="#slides" id="toc-slides" class="nav-link" data-scroll-target="#slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</a></li>
-  <li><a href="#readings" id="toc-readings" class="nav-link" data-scroll-target="#readings"><i class="fa-solid fa-book" aria-label="book"></i> Readings</a></li>
-  <li><a href="#assignments" id="toc-assignments" class="nav-link" data-scroll-target="#assignments"><i class="fa-solid fa-code" aria-label="code"></i> Assignments</a></li>
-  <li><a href="#quiz" id="toc-quiz" class="nav-link" data-scroll-target="#quiz"><i class="fa-solid fa-clipboard-question" aria-label="clipboard-question"></i> Quiz</a></li>
-  <li><a href="#session-recording" id="toc-session-recording" class="nav-link" data-scroll-target="#session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612062756c6c73657965203e7d7d-learning-objectives" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612062756c6c73657965203e7d7d-learning-objectives" class="nav-link active" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612062756c6c73657965203e7d7d-learning-objectives"><i class="fa-solid fa-bullseye" aria-label="bullseye"></i> Learning Objectives</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b203e7d7d-readings" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b203e7d7d-readings" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b203e7d7d-readings"><i class="fa-solid fa-book" aria-label="book"></i> Readings</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6465203e7d7d-assignments" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6465203e7d7d-assignments" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6465203e7d7d-assignments"><i class="fa-solid fa-code" aria-label="code"></i> Assignments</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d7175657374696f6e203e7d7d-quiz" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d7175657374696f6e203e7d7d-quiz" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d7175657374696f6e203e7d7d-quiz"><i class="fa-solid fa-clipboard-question" aria-label="clipboard-question"></i> Quiz</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</a></li>
   </ul>
 </nav>
     </div>
@@ -391,8 +398,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Are you ready for some data visualisations? This week is all about exploring data with <code>ggplot2</code> R package. We will also learn about the data science lifecycle.</p>
-<section id="learning-objectives" class="level2">
-<h2 class="anchored" data-anchor-id="learning-objectives"><i class="fa-solid fa-bullseye" aria-label="bullseye"></i> Learning Objectives</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612062756c6c73657965203e7d7d-learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612062756c6c73657965203e7d7d-learning-objectives"><i class="fa-solid fa-bullseye" aria-label="bullseye"></i> Learning Objectives</h2>
 <div class="cell">
 <ol type="1">
 <li>Learners can list the six elements of the data science lifecycle.</li>
@@ -402,21 +409,21 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 </div>
 </section>
-<section id="slides" class="level2">
-<h2 class="anchored" data-anchor-id="slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</h2>
 <p><a href="../slides/lec-02-visualisation.html">View slides in full screen</a> | <a href="https://github.com/ds4owd-002/website/raw/main/content/slides/lec-02-visualisation.pdf">Download slides as PDF</a></p>
 <iframe class="slide-deck" src="../slides/lec-02-visualisation.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 </section>
-<section id="readings" class="level2">
-<h2 class="anchored" data-anchor-id="readings"><i class="fa-solid fa-book" aria-label="book"></i> Readings</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b203e7d7d-readings" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b203e7d7d-readings"><i class="fa-solid fa-book" aria-label="book"></i> Readings</h2>
 <ol type="1">
 <li>Read <a href="https://r4ds.hadley.nz/whole-game">R for Data Science - Whole game</a></li>
 <li>Read <a href="https://r4ds.hadley.nz/workflow-basics">R for Data Science - Section 3 - Workflow basics</a></li>
 <li>Read <a href="https://r4ds.hadley.nz/data-visualize">R for Data Science - Section 2 - Data visualization</a></li>
 </ol>
 </section>
-<section id="assignments" class="level2">
-<h2 class="anchored" data-anchor-id="assignments"><i class="fa-solid fa-code" aria-label="code"></i> Assignments</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6465203e7d7d-assignments" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6465203e7d7d-assignments"><i class="fa-solid fa-code" aria-label="code"></i> Assignments</h2>
 <p><span class="highlight-yellow">Due date:</span> September 24, 2025</p>
 <p>Please complete the following assignments before the due date.</p>
 <ul>
@@ -425,15 +432,15 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p>Thank you for working through these assignments.</p>
 </section>
-<section id="quiz" class="level2">
-<h2 class="anchored" data-anchor-id="quiz"><i class="fa-solid fa-clipboard-question" aria-label="clipboard-question"></i> Quiz</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d7175657374696f6e203e7d7d-quiz" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d7175657374696f6e203e7d7d-quiz"><i class="fa-solid fa-clipboard-question" aria-label="clipboard-question"></i> Quiz</h2>
 <p><span class="highlight-yellow">Due date:</span> October 01, 2025</p>
 <p>Complete this quiz after you have worked through the assignments. Completing the quiz of each week is required to receive a course certificate at the end of the course.</p>
 <p>Access the quiz here: <a href="https://u4x6xe-lars-sch0bitz.shinyapps.io/ds4owd-002-quiz/" class="uri">https://u4x6xe-lars-sch0bitz.shinyapps.io/ds4owd-002-quiz/</a></p>
 <p>You can verify your submissions using our <a href="../../content/course/quiz-checker.html">Live Quiz Checker</a>.</p>
 </section>
-<section id="session-recording" class="level2">
-<h2 class="anchored" data-anchor-id="session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</h2>
 <p>You can access the Zoom recording of Module 2 on September 18, 2025. To watch the recording, you will need to register for it.</p>
 <p>Register for the recording at this link: <a href="https://ethz.zoom.us/rec/share/fxfezDds1UPpXjY-47ZIZN0be1nf9WFkt5wbm4zjf0CsVJEt9wyketdOKfleo-E_.GKy6wztwALoYMyjj" class="uri">https://ethz.zoom.us/rec/share/fxfezDds1UPpXjY-47ZIZN0be1nf9WFkt5wbm4zjf0CsVJEt9wyketdOKfleo-E_.GKy6wztwALoYMyjj</a></p>
 <p><span class="highlight-yellow">Note: The video will show once the recording has been processed.</span></p>
@@ -493,13 +500,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

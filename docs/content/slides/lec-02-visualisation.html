@@ -7,10 +7,10 @@
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.7.32">
+  <meta name="generator" content="quarto-1.10.19">
 
   <meta name="author" content="Lars Schöbitz">
   <title>data science for openwashdata – Data science lifecycle &amp; Exploratory data analysis using visualization</title>
@@ -20,10 +20,16 @@
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -98,7 +104,7 @@
     code span.vs { color: #20794d; } /* VerbatimString */
     code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
-  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-7f6b17d4932a75d55a8e568aa6354d81.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-c1d50891e4cbb566b4941e8b0ddbfc86.css">
   <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -206,7 +212,7 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Lars Schöbitz 
+Lars Schöbitz
 </div>
         <p class="quarto-title-affiliation">
             ETH Zurich
@@ -216,7 +222,7 @@ Lars Schöbitz
 
   <p class="date">Sep 18, 2025</p>
 </section>
-<section id="section" class="slide level2 center-align smaller">
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636972636c652d7175657374696f6e203e7d7d" class="slide level2 center-align smaller">
 <h2><i class="fa-solid fa-circle-question" aria-label="circle-question"></i></h2>
 <div style="margin-top: 50px; font-size: 1.5em">
 <p>Q: How do I successfully complete the course?</p>
@@ -228,7 +234,7 @@ Lars Schöbitz
 <p>2- Hand in a <span class="highlight-yellow">complete capstone project report</span> that uses a dataset of your choice by <span class="highlight-yellow">11 December 2025</span> (instructions will follow)</p>
 <p>While <span class="highlight-yellow">homework assignments</span> are not required for completion, we <span class="highlight-yellow">highly recommend working on them</span> and submitting it for feedback. This is the practice you need to become a data scientist.</p>
 </section>
-<section id="section-1" class="slide level2" data-background-image="img/lec-02/r_rollercoaster.png" data-background-size="contain">
+<section id="section" class="slide level2" data-background-image="img/lec-02/r_rollercoaster.png" data-background-size="contain">
 <h2></h2>
 
 <aside><div>
@@ -297,7 +303,7 @@ Lars Schöbitz
 <p>Image generated with <a href="https://openai.com/blog/dall-e/">DALL-E 3 by OpenAI</a></p>
 </div>
 </section>
-<section id="section-2" class="slide level2" data-background-image="img/lec-02/code_hero.jpg" data-background-size="contain">
+<section id="section-1" class="slide level2" data-background-image="img/lec-02/code_hero.jpg" data-background-size="contain">
 <h2></h2>
 <div class="footer">
 <p>Artwork by <a href="https://www.allisonhorst.com/"><span class="citation" data-cites="allison_horst">@allison_horst</span></a></p>
@@ -367,40 +373,40 @@ Lars Schöbitz
 <h1>Version Control - Terminology</h1>
 
 </section>
-<section id="section-3" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.001.png" data-background-size="contain">
+<section id="section-2" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.001.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-4" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.002.png" data-background-size="contain">
+<section id="section-3" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.002.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-5" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.003.png" data-background-size="contain">
+<section id="section-4" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.003.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-6" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.004.png" data-background-size="contain">
+<section id="section-5" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.004.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-7" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.005.png" data-background-size="contain">
+<section id="section-6" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.005.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-8" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.006.png" data-background-size="contain">
+<section id="section-7" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.006.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-9" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.007.png" data-background-size="contain">
+<section id="section-8" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.007.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-10" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.008.png" data-background-size="contain">
+<section id="section-9" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.008.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-11" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.009.png" data-background-size="contain">
+<section id="section-10" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.009.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-12" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.010.png" data-background-size="contain">
+<section id="section-11" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.010.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-13" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.011.png" data-background-size="contain">
+<section id="section-12" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.011.png" data-background-size="contain">
 <h2>-</h2>
 </section>
-<section id="section-14" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.012.png" data-background-size="contain">
+<section id="section-13" class="slide level2" data-background-image="img/lec-02/illustration-slides-git/illustration-slides-git.012.png" data-background-size="contain">
 <h2>-</h2>
 </section>
 <section id="remember-git-commit" class="slide level2">
@@ -455,7 +461,7 @@ Lars Schöbitz
 <h1>Data Science Lifecycle</h1>
 
 </section>
-<section id="section-15" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.001.png" data-background-size="contain">
+<section id="section-14" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.001.png" data-background-size="contain">
 <h2>-</h2>
 <aside class="notes">
 <p>Add notes</p>
@@ -471,7 +477,7 @@ Lars Schöbitz
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-16" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.002.png" data-background-size="contain">
+<section id="section-15" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.002.png" data-background-size="contain">
 <h2>-</h2>
 <aside class="notes">
 <ol type="1">
@@ -497,7 +503,7 @@ Lars Schöbitz
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-17" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.003.png" data-background-size="contain">
+<section id="section-16" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.003.png" data-background-size="contain">
 <h2>-</h2>
 <aside class="notes">
 <ol type="1">
@@ -519,7 +525,7 @@ Lars Schöbitz
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-18" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.004.png" data-background-size="contain">
+<section id="section-17" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.004.png" data-background-size="contain">
 <h2>-</h2>
 <aside class="notes">
 <ol type="1">
@@ -544,7 +550,7 @@ Lars Schöbitz
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-19" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.005.png" data-background-size="contain">
+<section id="section-18" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.005.png" data-background-size="contain">
 <h2>-</h2>
 <aside class="notes">
 <ol type="1">
@@ -570,7 +576,7 @@ Lars Schöbitz
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-20" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.006.png" data-background-size="contain">
+<section id="section-19" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.006.png" data-background-size="contain">
 <h2>-</h2>
 <aside class="notes">
 <ol type="1">
@@ -589,7 +595,7 @@ Lars Schöbitz
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-21" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.007.png" data-background-size="contain">
+<section id="section-20" class="slide level2" data-background-image="img/lec-02/data-science-lifecycle/data-science-lifecycle.007.png" data-background-size="contain">
 <h2>-</h2>
 <aside class="notes">
 <ol type="1">
@@ -662,62 +668,62 @@ Lars Schöbitz
 <li>Structure of the code for plots can be summarized as</li>
 </ul>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> [dataset], </span>
-<span id="cb1-2"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> [x<span class="sc">-</span>variable], </span>
-<span id="cb1-3"><a></a>                     <span class="at">y =</span> [y<span class="sc">-</span>variable])) <span class="sc">+</span></span>
-<span id="cb1-4"><a></a>  <span class="fu">geom_xxx</span>() <span class="sc">+</span></span>
-<span id="cb1-5"><a></a>  other options</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> [dataset], </span>
+<span id="cb1-2"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> [x<span class="sc">-</span>variable], </span>
+<span id="cb1-3"><a aria-label="3"></a>                     <span class="at">y =</span> [y<span class="sc">-</span>variable])) <span class="sc">+</span></span>
+<span id="cb1-4"><a aria-label="4"></a>  <span class="fu">geom_xxx</span>() <span class="sc">+</span></span>
+<span id="cb1-5"><a aria-label="5"></a>  other options</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="code-structure-1" class="slide level2" data-auto-animate="true">
 <h2 data-id="quarto-animate-title">Code structure</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb2-1" class="hljs-ln-code"><a></a><span class="fu">ggplot</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb2-1" class="hljs-ln-code"><a aria-label="1"></a><span class="fu">ggplot</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/unnamed-chunk-7-1.png" width="672" class="r-stretch"></section>
 <section id="code-structure-2" class="slide level2" data-auto-animate="true">
 <h2 data-id="quarto-animate-title">Code structure</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb3-1" class="hljs-ln-code"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb3-1" class="hljs-ln-code"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/unnamed-chunk-8-1.png" width="672" class="r-stretch"></section>
 <section id="code-structure-3" class="slide level2" data-auto-animate="true">
 <h2 data-id="quarto-animate-title">Code structure</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb4-1" class="hljs-ln-code"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
-<span id="cb4-2" class="hljs-ln-code"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>()) </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb4-1" class="hljs-ln-code"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
+<span id="cb4-2" class="hljs-ln-code"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>()) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/unnamed-chunk-9-1.png" width="672" class="r-stretch"></section>
 <section id="code-structure-4" class="slide level2" data-auto-animate="true">
 <h2 data-id="quarto-animate-title">Code structure</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb5-1" class="hljs-ln-code"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
-<span id="cb5-2" class="hljs-ln-code"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> continent,</span>
-<span id="cb5-3" class="hljs-ln-code"><a></a>                     <span class="at">y =</span> lifeExp))  </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb5-1" class="hljs-ln-code"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
+<span id="cb5-2" class="hljs-ln-code"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> continent,</span>
+<span id="cb5-3" class="hljs-ln-code"><a aria-label="3"></a>                     <span class="at">y =</span> lifeExp))  </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/unnamed-chunk-10-1.png" width="672" class="r-stretch"></section>
 <section id="code-structure-5" class="slide level2" data-auto-animate="true">
 <h2 data-id="quarto-animate-title">Code structure</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb6-1" class="hljs-ln-code"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
-<span id="cb6-2" class="hljs-ln-code"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> continent,</span>
-<span id="cb6-3" class="hljs-ln-code"><a></a>                     <span class="at">y =</span> lifeExp)) <span class="sc">+</span></span>
-<span id="cb6-4" class="hljs-ln-code"><a></a>  <span class="fu">geom_boxplot</span>() </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb6-1" class="hljs-ln-code"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
+<span id="cb6-2" class="hljs-ln-code"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> continent,</span>
+<span id="cb6-3" class="hljs-ln-code"><a aria-label="3"></a>                     <span class="at">y =</span> lifeExp)) <span class="sc">+</span></span>
+<span id="cb6-4" class="hljs-ln-code"><a aria-label="4"></a>  <span class="fu">geom_boxplot</span>() </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/unnamed-chunk-11-1.png" width="672" class="r-stretch"></section>
 <section id="code-structure-6" class="slide level2" data-auto-animate="true">
 <h2 data-id="quarto-animate-title">Code structure</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb7-1" class="hljs-ln-code"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
-<span id="cb7-2" class="hljs-ln-code"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> continent,</span>
-<span id="cb7-3" class="hljs-ln-code"><a></a>                     <span class="at">y =</span> lifeExp)) <span class="sc">+</span></span>
-<span id="cb7-4" class="hljs-ln-code"><a></a>  <span class="fu">geom_boxplot</span>() <span class="sc">+</span></span>
-<span id="cb7-5" class="hljs-ln-code"><a></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy" data-id="quarto-animate-code"><code class="sourceCode r hljs"><span id="cb7-1" class="hljs-ln-code"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder,</span>
+<span id="cb7-2" class="hljs-ln-code"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> continent,</span>
+<span id="cb7-3" class="hljs-ln-code"><a aria-label="3"></a>                     <span class="at">y =</span> lifeExp)) <span class="sc">+</span></span>
+<span id="cb7-4" class="hljs-ln-code"><a aria-label="4"></a>  <span class="fu">geom_boxplot</span>() <span class="sc">+</span></span>
+<span id="cb7-5" class="hljs-ln-code"><a aria-label="5"></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/unnamed-chunk-12-1.png" width="672" class="r-stretch"></section></section>
@@ -880,9 +886,9 @@ Figure&nbsp;1: Diagram depicting how a boxplot is created.
 <li>for visualizing distribution of continuous (numerical) variables</li>
 </ul>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb8" data-code-line-numbers="|3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> penguins,</span>
-<span id="cb8-2"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> body_mass_g)) <span class="sc">+</span></span>
-<span id="cb8-3"><a></a>  <span class="fu">geom_histogram</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8" data-code-line-numbers="|3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> penguins,</span>
+<span id="cb8-2"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> body_mass_g)) <span class="sc">+</span></span>
+<span id="cb8-3"><a aria-label="3"></a>  <span class="fu">geom_histogram</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/histogram-penguins-1.png" width="576" class="r-stretch"></section>
@@ -892,9 +898,9 @@ Figure&nbsp;1: Diagram depicting how a boxplot is created.
 <li>for visualizing distribution of categorical (non-numerical) variables</li>
 </ul>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb9" data-code-line-numbers="|3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> penguins,</span>
-<span id="cb9-2"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> species)) <span class="sc">+</span></span>
-<span id="cb9-3"><a></a>  <span class="fu">geom_bar</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9" data-code-line-numbers="|3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> penguins,</span>
+<span id="cb9-2"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> species)) <span class="sc">+</span></span>
+<span id="cb9-3"><a aria-label="3"></a>  <span class="fu">geom_bar</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/barplot-penguins-1.png" width="576" class="r-stretch"></section>
@@ -904,14 +910,14 @@ Figure&nbsp;1: Diagram depicting how a boxplot is created.
 <li>for visualizing relationships between two continuous (numerical) variables</li>
 </ul>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb10" data-code-line-numbers="|6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder_2007,</span>
-<span id="cb10-2"><a></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> gdpPercap,</span>
-<span id="cb10-3"><a></a>                     <span class="at">y =</span> lifeExp,</span>
-<span id="cb10-4"><a></a>                     <span class="at">size =</span> pop,</span>
-<span id="cb10-5"><a></a>                     <span class="at">color =</span> continent)) <span class="sc">+</span></span>
-<span id="cb10-6"><a></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb10-7"><a></a>  <span class="fu">scale_color_colorblind</span>() <span class="sc">+</span></span>
-<span id="cb10-8"><a></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10" data-code-line-numbers="|6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a aria-label="1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> gapminder_2007,</span>
+<span id="cb10-2"><a aria-label="2"></a>       <span class="at">mapping =</span> <span class="fu">aes</span>(<span class="at">x =</span> gdpPercap,</span>
+<span id="cb10-3"><a aria-label="3"></a>                     <span class="at">y =</span> lifeExp,</span>
+<span id="cb10-4"><a aria-label="4"></a>                     <span class="at">size =</span> pop,</span>
+<span id="cb10-5"><a aria-label="5"></a>                     <span class="at">color =</span> continent)) <span class="sc">+</span></span>
+<span id="cb10-6"><a aria-label="6"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb10-7"><a aria-label="7"></a>  <span class="fu">scale_color_colorblind</span>() <span class="sc">+</span></span>
+<span id="cb10-8"><a aria-label="8"></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="lec-02-visualisation_files/figure-revealjs/scatterplot-gdp-lifeExp-1.png" width="576" class="r-stretch"></section>
@@ -1166,7 +1172,7 @@ Figure&nbsp;1: Diagram depicting how a boxplot is created.
         margin: 0.1,
 
         math: {
-          mathjax: 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js',
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
           config: 'TeX-AMS_HTML-full',
           tex2jax: {
             inlineMath: [['\\(','\\)']],
@@ -1278,13 +1284,14 @@ Figure&nbsp;1: Diagram depicting how a boxplot is created.
           e.clearSelection();
         }
         const getTextToCopy = function(trigger) {
-            const codeEl = trigger.previousElementSibling.cloneNode(true);
-            for (const childEl of codeEl.children) {
-              if (isCodeAnnotation(childEl)) {
-                childEl.remove();
-              }
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
             }
-            return codeEl.innerText;
+          }
+          return codeEl.innerText;
         }
         const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
           text: getTextToCopy

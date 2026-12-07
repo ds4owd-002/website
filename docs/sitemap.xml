@@ -1,103 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/ds4owd-001-lesson-plan-module-02.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/modules/ds4owd-001-lesson-plan-module-01.html</loc>
     <lastmod>2025-10-01T19:11:59.991Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/LICENSE.html</loc>
-    <lastmod>2025-09-10T17:49:01.726Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/index.html</loc>
+    <lastmod>2025-10-01T19:12:00.614Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-10-graduation.html</loc>
-    <lastmod>2025-12-18T12:47:37.273Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-08-quarto.html</loc>
+    <lastmod>2026-12-03T20:54:32.912Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-07-pivoting-joining.html</loc>
-    <lastmod>2025-11-13T11:43:33.899Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-06-vectors.html</loc>
+    <lastmod>2025-10-30T09:46:12.558Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-05-conditions.html</loc>
-    <lastmod>2025-10-23T09:10:54.095Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-04-spreadsheets.html</loc>
+    <lastmod>2025-10-22T20:12:07.375Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-03-transformation.html</loc>
-    <lastmod>2025-10-22T20:11:51.380Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-02-visualisation.html</loc>
+    <lastmod>2025-10-07T09:27:41.862Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-01-welcome.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-00-qa-session.html</loc>
+    <lastmod>2025-10-01T19:12:00.142Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/wk-00-template.html</loc>
+    <lastmod>2025-10-01T19:11:59.992Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-09.html</loc>
+    <lastmod>2025-12-01T12:44:30.935Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-07.html</loc>
+    <lastmod>2025-11-20T12:14:19.378Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-05.html</loc>
+    <lastmod>2025-10-28T09:18:17.882Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-03.html</loc>
     <lastmod>2025-10-07T09:27:41.861Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/project/index.html</loc>
-    <lastmod>2025-12-01T12:45:03.284Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-10.html</loc>
-    <lastmod>2025-12-18T12:37:37.082Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-08.html</loc>
-    <lastmod>2025-11-23T21:08:14.144Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-06.html</loc>
-    <lastmod>2025-10-30T15:29:51.478Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-04.html</loc>
-    <lastmod>2025-10-22T20:00:02.321Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-02.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-01.html</loc>
     <lastmod>2025-10-01T19:11:59.991Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-00.html</loc>
-    <lastmod>2025-10-01T19:11:59.991Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/guide/index.html</loc>
+    <lastmod>2025-12-01T12:44:30.935Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/course/sign-up.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/course/quiz-checker.html</loc>
     <lastmod>2025-10-01T19:11:59.973Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/course/code_of_conduct.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/course/calendar.html</loc>
     <lastmod>2025-10-01T19:11:59.973Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/course/about.html</loc>
-    <lastmod>2025-10-01T19:11:59.973Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-07/am-07-2-project-metadata.html</loc>
+    <lastmod>2025-11-13T11:27:40.535Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-07/am-07-1-pivoting.html</loc>
-    <lastmod>2025-11-13T11:18:27.735Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-06/am-06-2-reading.html</loc>
+    <lastmod>2025-10-30T10:31:58.082Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-06/am-06-1-cross-references.html</loc>
-    <lastmod>2025-10-30T12:56:35.746Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-05/am-05-1-project-data.html</loc>
+    <lastmod>2025-10-30T09:23:32.465Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-04/am-04-2-study-groups.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-04/am-04-1-data.html</loc>
     <lastmod>2025-10-07T09:27:41.860Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-03/am-03-2-spreadsheet.html</loc>
-    <lastmod>2025-10-02T10:49:45.057Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-02/am-02-2-data-visualisation.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-03/am-03-1-data-transformation.html</loc>
     <lastmod>2025-10-02T10:49:45.056Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-5-github-workflow.html</loc>
-    <lastmod>2025-10-01T19:11:59.861Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-02/am-02-1-bookmarks.html</loc>
+    <lastmod>2025-10-02T10:49:45.056Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-3-github-pat.html</loc>
-    <lastmod>2025-10-01T19:11:59.861Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-1-posit.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-4-github-clone.html</loc>
     <lastmod>2025-10-01T19:11:59.861Z</lastmod>
   </url>
   <url>
@@ -105,95 +97,103 @@
     <lastmod>2025-10-01T19:11:59.861Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-4-github-clone.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-1-posit.html</loc>
     <lastmod>2025-10-01T19:11:59.861Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-02/am-02-1-bookmarks.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-3-github-pat.html</loc>
+    <lastmod>2025-10-01T19:11:59.861Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-01/am-01-5-github-workflow.html</loc>
+    <lastmod>2025-10-01T19:11:59.861Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-02/am-02-2-data-visualisation.html</loc>
     <lastmod>2025-10-02T10:49:45.056Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-03/am-03-1-data-transformation.html</loc>
-    <lastmod>2025-10-02T10:49:45.056Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-03/am-03-2-spreadsheet.html</loc>
+    <lastmod>2025-10-02T10:49:45.057Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-04/am-04-1-data.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-04/am-04-2-study-groups.html</loc>
     <lastmod>2025-10-07T09:27:41.860Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-05/am-05-1-project-data.html</loc>
-    <lastmod>2025-10-30T09:23:32.465Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-06/am-06-1-cross-references.html</loc>
+    <lastmod>2025-10-30T12:56:35.746Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-06/am-06-2-reading.html</loc>
-    <lastmod>2025-10-30T10:31:58.082Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/assignments/md-07/am-07-1-pivoting.html</loc>
+    <lastmod>2025-11-13T11:18:27.735Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/assignments/md-07/am-07-2-project-metadata.html</loc>
-    <lastmod>2025-11-13T11:27:40.535Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/course/calendar.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/course/about.html</loc>
     <lastmod>2025-10-01T19:11:59.973Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/course/quiz-checker.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/course/code_of_conduct.html</loc>
     <lastmod>2025-10-01T19:11:59.973Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/guide/index.html</loc>
-    <lastmod>2025-12-01T12:44:30.935Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/course/sign-up.html</loc>
+    <lastmod>2025-10-01T19:11:59.973Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-01.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-00.html</loc>
     <lastmod>2025-10-01T19:11:59.991Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-03.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-02.html</loc>
+    <lastmod>2025-10-01T19:11:59.991Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-04.html</loc>
+    <lastmod>2025-10-22T20:00:02.321Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-06.html</loc>
+    <lastmod>2025-10-30T15:29:51.478Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-08.html</loc>
+    <lastmod>2025-11-23T21:08:14.144Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/modules/md-10.html</loc>
+    <lastmod>2025-12-18T12:37:37.082Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/project/index.html</loc>
+    <lastmod>2025-12-01T12:45:03.284Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-01-welcome.html</loc>
     <lastmod>2025-10-07T09:27:41.861Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-05.html</loc>
-    <lastmod>2025-10-28T09:18:17.882Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-03-transformation.html</loc>
+    <lastmod>2025-10-22T20:11:51.380Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-07.html</loc>
-    <lastmod>2025-11-20T12:14:19.378Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-05-conditions.html</loc>
+    <lastmod>2025-10-23T09:10:54.095Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/md-09.html</loc>
-    <lastmod>2025-12-01T12:44:30.935Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-07-pivoting-joining.html</loc>
+    <lastmod>2025-11-13T11:43:33.899Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/wk-00-template.html</loc>
-    <lastmod>2025-10-01T19:11:59.992Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/content/slides/lec-10-graduation.html</loc>
+    <lastmod>2025-12-18T12:47:37.273Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-00-qa-session.html</loc>
-    <lastmod>2025-10-01T19:12:00.142Z</lastmod>
+    <loc>https://ds4owd-002.github.io/website/LICENSE.html</loc>
+    <lastmod>2025-09-10T17:49:01.726Z</lastmod>
   </url>
   <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-02-visualisation.html</loc>
-    <lastmod>2025-10-07T09:27:41.862Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-04-spreadsheets.html</loc>
-    <lastmod>2025-10-22T20:12:07.375Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-06-vectors.html</loc>
-    <lastmod>2025-10-30T09:46:12.558Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/slides/lec-08-quarto.html</loc>
-    <lastmod>2025-11-20T12:07:04.158Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/index.html</loc>
-    <lastmod>2025-10-01T19:12:00.614Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ds4owd-002.github.io/website/content/modules/ds4owd-001-lesson-plan-module-01.html</loc>
+    <loc>https://ds4owd-002.github.io/website/content/modules/ds4owd-001-lesson-plan-module-02.html</loc>
     <lastmod>2025-10-01T19:11:59.991Z</lastmod>
   </url>
 </urlset>

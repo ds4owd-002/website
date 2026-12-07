@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>Module 10 – data science for openwashdata</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,10 +40,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-bd5625f23cebf6722bdc04305c09f978.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-a85cb1746215227068200cc235eba86b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -85,7 +91,8 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header">
       <a href="../../index.html" class="sidebar-logo-link">
-      <img src="../../img/OWD-logo-20.png" alt="openwashdata logo." class="sidebar-logo py-0 d-lg-inline d-none">
+      <img src="../../img/OWD-logo-20.png" alt="openwashdata logo." class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../img/OWD-logo-20.png" alt="openwashdata logo." class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       <div class="sidebar-tools-main">
     <a href="https://github.com/ds4owd-002" title="GitHub organization" class="quarto-navigation-tool px-1" aria-label="GitHub organization"><i class="bi bi-github"></i></a>
@@ -344,13 +351,13 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#graduation-event" id="toc-graduation-event" class="nav-link active" data-scroll-target="#graduation-event"><i class="fa-solid fa-graduation-cap" aria-label="graduation-cap"></i> Graduation Event</a></li>
-  <li><a href="#slides" id="toc-slides" class="nav-link" data-scroll-target="#slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</a></li>
-  <li><a href="#event-agenda" id="toc-event-agenda" class="nav-link" data-scroll-target="#event-agenda"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Event Agenda</a></li>
-  <li><a href="#course-completion" id="toc-course-completion" class="nav-link" data-scroll-target="#course-completion"><i class="fa-solid fa-trophy" aria-label="trophy"></i> Course Completion</a></li>
-  <li><a href="#post-course-survey" id="toc-post-course-survey" class="nav-link" data-scroll-target="#post-course-survey"><i class="fa-solid fa-clipboard-check" aria-label="clipboard-check"></i> Post-Course Survey</a></li>
-  <li><a href="#stay-connected" id="toc-stay-connected" class="nav-link" data-scroll-target="#stay-connected"><i class="fa-solid fa-newspaper" aria-label="newspaper"></i> Stay Connected</a></li>
-  <li><a href="#session-recording" id="toc-session-recording" class="nav-link" data-scroll-target="#session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612067726164756174696f6e2d636170203e7d7d-graduation-event" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612067726164756174696f6e2d636170203e7d7d-graduation-event" class="nav-link active" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612067726164756174696f6e2d636170203e7d7d-graduation-event"><i class="fa-solid fa-graduation-cap" aria-label="graduation-cap"></i> Graduation Event</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063616c656e646172203e7d7d-event-agenda" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063616c656e646172203e7d7d-event-agenda" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063616c656e646172203e7d7d-event-agenda"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Event Agenda</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612074726f706879203e7d7d-course-completion" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612074726f706879203e7d7d-course-completion" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612074726f706879203e7d7d-course-completion"><i class="fa-solid fa-trophy" aria-label="trophy"></i> Course Completion</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d636865636b203e7d7d-post-course-survey" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d636865636b203e7d7d-post-course-survey" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d636865636b203e7d7d-post-course-survey"><i class="fa-solid fa-clipboard-check" aria-label="clipboard-check"></i> Post-Course Survey</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206e6577737061706572203e7d7d-stay-connected" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206e6577737061706572203e7d7d-stay-connected" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206e6577737061706572203e7d7d-stay-connected"><i class="fa-solid fa-newspaper" aria-label="newspaper"></i> Stay Connected</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</a></li>
   </ul>
 </nav>
     </div>
@@ -390,17 +397,17 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="graduation-event" class="level2">
-<h2 class="anchored" data-anchor-id="graduation-event"><i class="fa-solid fa-graduation-cap" aria-label="graduation-cap"></i> Graduation Event</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612067726164756174696f6e2d636170203e7d7d-graduation-event" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612067726164756174696f6e2d636170203e7d7d-graduation-event"><i class="fa-solid fa-graduation-cap" aria-label="graduation-cap"></i> Graduation Event</h2>
 <p>Congratulations on completing the ds4owd-002 course! Join us for our graduation celebration on December 18, 2025.</p>
 </section>
-<section id="slides" class="level2">
-<h2 class="anchored" data-anchor-id="slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646973706c6179203e7d7d-slides"><i class="fa-solid fa-display" aria-label="display"></i> Slides</h2>
 <p><a href="../slides/lec-10-graduation.html">View slides in full screen</a> | <a href="https://github.com/ds4owd-002/website/raw/main/content/slides/lec-10-graduation.pdf">Download slides as PDF</a></p>
 <iframe class="slide-deck" src="../slides/lec-10-graduation.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 </section>
-<section id="event-agenda" class="level2">
-<h2 class="anchored" data-anchor-id="event-agenda"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Event Agenda</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063616c656e646172203e7d7d-event-agenda" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063616c656e646172203e7d7d-event-agenda"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Event Agenda</h2>
 <div class="cell">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -520,22 +527,22 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
-<section id="course-completion" class="level2">
-<h2 class="anchored" data-anchor-id="course-completion"><i class="fa-solid fa-trophy" aria-label="trophy"></i> Course Completion</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612074726f706879203e7d7d-course-completion" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612074726f706879203e7d7d-course-completion"><i class="fa-solid fa-trophy" aria-label="trophy"></i> Course Completion</h2>
 <p>You successfully complete the course and receive a certificate of completion if you:</p>
 <ol type="1">
 <li><span class="highlight-yellow">Hand in a complete capstone project report</span> that uses a dataset of your choice</li>
 <li>Complete all quizzes from module 1 through module 6</li>
 </ol>
 </section>
-<section id="post-course-survey" class="level2">
-<h2 class="anchored" data-anchor-id="post-course-survey"><i class="fa-solid fa-clipboard-check" aria-label="clipboard-check"></i> Post-Course Survey</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d636865636b203e7d7d-post-course-survey" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6970626f6172642d636865636b203e7d7d-post-course-survey"><i class="fa-solid fa-clipboard-check" aria-label="clipboard-check"></i> Post-Course Survey</h2>
 <p>We would appreciate your feedback! Please complete the short post-course survey:</p>
 <p><a href="https://forms.gle/cahqbLBoGt4eKu7K8" class="uri">https://forms.gle/cahqbLBoGt4eKu7K8</a></p>
 <p>Without the free-text questions, the survey will take a maximum of 5 minutes to complete.</p>
 </section>
-<section id="stay-connected" class="level2">
-<h2 class="anchored" data-anchor-id="stay-connected"><i class="fa-solid fa-newspaper" aria-label="newspaper"></i> Stay Connected</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206e6577737061706572203e7d7d-stay-connected" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206e6577737061706572203e7d7d-stay-connected"><i class="fa-solid fa-newspaper" aria-label="newspaper"></i> Stay Connected</h2>
 <p>Subscribe to the <a href="https://buttondown.com/openwashdata">openwashdata newsletter</a> to receive:</p>
 <ul>
 <li>Updates on future workshops</li>
@@ -543,8 +550,8 @@ ul.task-list li input[type="checkbox"] {
 <li>News about the openwashdata community</li>
 </ul>
 </section>
-<section id="session-recording" class="level2">
-<h2 class="anchored" data-anchor-id="session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120766964656f203e7d7d-session-recording"><i class="fa-solid fa-video" aria-label="video"></i> Session Recording</h2>
 <p>We will not record this session.</p>
 
 
@@ -602,13 +609,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

@@ -7,10 +7,10 @@
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.7.32">
+  <meta name="generator" content="quarto-1.10.19">
 
   <meta name="author" content="Lars Schöbitz">
   <title>data science for openwashdata – Conditions &amp; Dates &amp; Tables</title>
@@ -20,10 +20,16 @@
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -98,7 +104,7 @@
     code span.vs { color: #20794d; } /* VerbatimString */
     code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
-  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-7f6b17d4932a75d55a8e568aa6354d81.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-c1d50891e4cbb566b4941e8b0ddbfc86.css">
   <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -206,7 +212,7 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Lars Schöbitz 
+Lars Schöbitz
 </div>
         <p class="quarto-title-affiliation">
             ETH Zurich
@@ -368,11 +374,11 @@ Lars Schöbitz
 <li>A mistake happened during data entry for sample id 16. Use <code>mutate()</code> and <code>case_when()</code> to change the ts value of 0.72 to 8.72.</li>
 </ol>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a></a>sludge <span class="sc">|&gt;</span> </span>
-<span id="cb1-2"><a></a>    <span class="fu">mutate</span>(<span class="at">ts =</span> <span class="fu">case_when</span>(</span>
-<span id="cb1-3"><a></a>        ts <span class="sc">==</span>  <span class="fl">0.72</span> <span class="sc">~</span> <span class="fl">8.72</span>,</span>
-<span id="cb1-4"><a></a>        <span class="at">.default =</span> ts</span>
-<span id="cb1-5"><a></a>    ))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a aria-label="1"></a>sludge <span class="sc">|&gt;</span> </span>
+<span id="cb1-2"><a aria-label="2"></a>    <span class="fu">mutate</span>(<span class="at">ts =</span> <span class="fu">case_when</span>(</span>
+<span id="cb1-3"><a aria-label="3"></a>        ts <span class="sc">==</span>  <span class="fl">0.72</span> <span class="sc">~</span> <span class="fl">8.72</span>,</span>
+<span id="cb1-4"><a aria-label="4"></a>        <span class="at">.default =</span> ts</span>
+<span id="cb1-5"><a aria-label="5"></a>    ))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -826,7 +832,7 @@ Lars Schöbitz
 }
 </style>
 
-<table class="gt_table caption-top" data-quarto-postprocess="true" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+<table class="gt_table caption-top" data-quarto-bootstrap="false">
 <thead>
 <tr class="gt_col_headings header">
 <th id="id" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">id</th>
@@ -1011,11 +1017,11 @@ Lars Schöbitz
 <li>Another mistake happened during data entry for sample id 6. Use <code>mutate()</code> and <code>case_when()</code> to change the system value of id 6 from “pit latrine” to “septic tank”.</li>
 </ol>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a></a>sludge <span class="sc">|&gt;</span> </span>
-<span id="cb2-2"><a></a>    <span class="fu">mutate</span>(<span class="at">system =</span> <span class="fu">case_when</span>(</span>
-<span id="cb2-3"><a></a>        id <span class="sc">==</span>  <span class="dv">6</span> <span class="sc">~</span> <span class="st">"septic tank"</span>,</span>
-<span id="cb2-4"><a></a>        <span class="at">.default =</span> system</span>
-<span id="cb2-5"><a></a>    ))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a aria-label="1"></a>sludge <span class="sc">|&gt;</span> </span>
+<span id="cb2-2"><a aria-label="2"></a>    <span class="fu">mutate</span>(<span class="at">system =</span> <span class="fu">case_when</span>(</span>
+<span id="cb2-3"><a aria-label="3"></a>        id <span class="sc">==</span>  <span class="dv">6</span> <span class="sc">~</span> <span class="st">"septic tank"</span>,</span>
+<span id="cb2-4"><a aria-label="4"></a>        <span class="at">.default =</span> system</span>
+<span id="cb2-5"><a aria-label="5"></a>    ))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -1469,7 +1475,7 @@ Lars Schöbitz
 }
 </style>
 
-<table class="gt_table caption-top" data-quarto-postprocess="true" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+<table class="gt_table caption-top" data-quarto-bootstrap="false">
 <thead>
 <tr class="gt_col_headings header">
 <th id="id" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">id</th>
@@ -1662,12 +1668,12 @@ Lars Schöbitz
 <section id="task-3-stretch-goal-1" class="slide level2">
 <h2>Task 3 (stretch goal)</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a></a>sludge <span class="sc">|&gt;</span> </span>
-<span id="cb3-2"><a></a>    <span class="fu">mutate</span>(<span class="at">ts_cat =</span> <span class="fu">case_when</span>(</span>
-<span id="cb3-3"><a></a>        ts <span class="sc">&lt;</span> <span class="dv">15</span> <span class="sc">~</span> <span class="st">"low"</span>,</span>
-<span id="cb3-4"><a></a>        ts <span class="sc">&gt;=</span> <span class="dv">15</span> <span class="sc">&amp;</span> ts <span class="sc">&lt;=</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"medium"</span>,</span>
-<span id="cb3-5"><a></a>        ts <span class="sc">&gt;</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"high"</span></span>
-<span id="cb3-6"><a></a>    ))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a aria-label="1"></a>sludge <span class="sc">|&gt;</span> </span>
+<span id="cb3-2"><a aria-label="2"></a>    <span class="fu">mutate</span>(<span class="at">ts_cat =</span> <span class="fu">case_when</span>(</span>
+<span id="cb3-3"><a aria-label="3"></a>        ts <span class="sc">&lt;</span> <span class="dv">15</span> <span class="sc">~</span> <span class="st">"low"</span>,</span>
+<span id="cb3-4"><a aria-label="4"></a>        ts <span class="sc">&gt;=</span> <span class="dv">15</span> <span class="sc">&amp;</span> ts <span class="sc">&lt;=</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"medium"</span>,</span>
+<span id="cb3-5"><a aria-label="5"></a>        ts <span class="sc">&gt;</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"high"</span></span>
+<span id="cb3-6"><a aria-label="6"></a>    ))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -2121,7 +2127,7 @@ Lars Schöbitz
 }
 </style>
 
-<table class="gt_table caption-top" data-quarto-postprocess="true" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+<table class="gt_table caption-top" data-quarto-bootstrap="false">
 <thead>
 <tr class="gt_col_headings header">
 <th id="id" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">id</th>
@@ -2324,13 +2330,13 @@ Lars Schöbitz
 <section id="task-3-stretch-goal-2" class="slide level2">
 <h2>Task 3 (stretch goal)</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a></a>sludge <span class="sc">|&gt;</span> </span>
-<span id="cb4-2"><a></a>    <span class="fu">mutate</span>(<span class="at">ts_cat =</span> <span class="fu">case_when</span>(</span>
-<span id="cb4-3"><a></a>        ts <span class="sc">&lt;</span> <span class="dv">15</span> <span class="sc">~</span> <span class="st">"low"</span>,</span>
-<span id="cb4-4"><a></a>        ts <span class="sc">&gt;=</span> <span class="dv">15</span> <span class="sc">&amp;</span> ts <span class="sc">&lt;=</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"medium"</span>,</span>
-<span id="cb4-5"><a></a>        ts <span class="sc">&gt;</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"high"</span></span>
-<span id="cb4-6"><a></a>    )) <span class="sc">|&gt;</span> </span>
-<span id="cb4-7"><a></a>  <span class="fu">count</span>(ts_cat)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a aria-label="1"></a>sludge <span class="sc">|&gt;</span> </span>
+<span id="cb4-2"><a aria-label="2"></a>    <span class="fu">mutate</span>(<span class="at">ts_cat =</span> <span class="fu">case_when</span>(</span>
+<span id="cb4-3"><a aria-label="3"></a>        ts <span class="sc">&lt;</span> <span class="dv">15</span> <span class="sc">~</span> <span class="st">"low"</span>,</span>
+<span id="cb4-4"><a aria-label="4"></a>        ts <span class="sc">&gt;=</span> <span class="dv">15</span> <span class="sc">&amp;</span> ts <span class="sc">&lt;=</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"medium"</span>,</span>
+<span id="cb4-5"><a aria-label="5"></a>        ts <span class="sc">&gt;</span> <span class="dv">50</span> <span class="sc">~</span> <span class="st">"high"</span></span>
+<span id="cb4-6"><a aria-label="6"></a>    )) <span class="sc">|&gt;</span> </span>
+<span id="cb4-7"><a aria-label="7"></a>  <span class="fu">count</span>(ts_cat)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -2784,7 +2790,7 @@ Lars Schöbitz
 }
 </style>
 
-<table class="gt_table caption-top" data-quarto-postprocess="true" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+<table class="gt_table caption-top" data-quarto-bootstrap="false">
 <thead>
 <tr class="gt_col_headings header">
 <th id="ts_cat" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">ts_cat</th>
@@ -2912,13 +2918,13 @@ Lars Schöbitz
 <p>becomes:</p>
 <p>See <a href="#/tbl-penguins" class="quarto-xref">Table&nbsp;1</a> for data on a few penguins.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb5-1"><a></a><span class="in">```{r}</span></span>
-<span id="cb5-2"><a></a><span class="co">#| label: tbl-penguins</span></span>
-<span id="cb5-3"><a></a><span class="co">#| tbl-cap: A few penguins</span></span>
-<span id="cb5-4"><a></a></span>
-<span id="cb5-5"><a></a><span class="fu">head</span>(penguins) <span class="sc">|&gt;</span> </span>
-<span id="cb5-6"><a></a>  <span class="fu">gt</span>()</span>
-<span id="cb5-7"><a></a><span class="in">```</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb5-1"><a aria-label="1"></a><span class="in">```{r}</span></span>
+<span id="cb5-2"><a aria-label="2"></a><span class="co">#| label: tbl-penguins</span></span>
+<span id="cb5-3"><a aria-label="3"></a><span class="co">#| tbl-cap: A few penguins</span></span>
+<span id="cb5-4"><a aria-label="4"></a></span>
+<span id="cb5-5"><a aria-label="5"></a><span class="fu">head</span>(penguins) <span class="sc">|&gt;</span> </span>
+<span id="cb5-6"><a aria-label="6"></a>  <span class="fu">gt</span>()</span>
+<span id="cb5-7"><a aria-label="7"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="tbl-penguins" class="cell quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-penguins-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -3376,7 +3382,7 @@ Table&nbsp;1: A few penguins
 }
 </style>
 
-<table class="gt_table do-not-create-environment cell caption-top" data-quarto-postprocess="true" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+<table class="gt_table cell caption-top" data-quarto-bootstrap="false">
 <thead>
 <tr class="gt_col_headings header">
 <th id="species" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">species</th>
@@ -3725,7 +3731,7 @@ Table&nbsp;1: A few penguins
         margin: 0.1,
 
         math: {
-          mathjax: 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js',
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
           config: 'TeX-AMS_HTML-full',
           tex2jax: {
             inlineMath: [['\\(','\\)']],
@@ -3837,13 +3843,14 @@ Table&nbsp;1: A few penguins
           e.clearSelection();
         }
         const getTextToCopy = function(trigger) {
-            const codeEl = trigger.previousElementSibling.cloneNode(true);
-            for (const childEl of codeEl.children) {
-              if (isCodeAnnotation(childEl)) {
-                childEl.remove();
-              }
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
             }
-            return codeEl.innerText;
+          }
+          return codeEl.innerText;
         }
         const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
           text: getTextToCopy
