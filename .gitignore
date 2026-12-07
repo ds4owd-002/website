@@ -63,3 +63,4 @@ docs/CLAUDE.html
 
 # issues data
 data/all_issues.rds
+**/*.quarto_ipynb

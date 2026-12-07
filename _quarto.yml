@@ -6,6 +6,7 @@ project:
     - "*.md"
     - "!CLAUDE.md"
     - "!CONTRIBUTING.md"
+    - "!linkedin-post-graduation.md"
 
 metadata-files:
   - _variables.yml
