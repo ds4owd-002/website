@@ -16,7 +16,8 @@ course:
   
 platforms:
   posit-cloud: "https://posit.cloud/spaces/663318"
-  posit-cloud-access: "join?access_code=8IiLL7Fi5kH6ElaW8G8njVf5kseZab61yqFMpnPu"
+  # Join link removed on 2026-12-06: the access code was public and is reset in Posit Cloud.
+  posit-cloud-access: ""
   pre-course-survey: "https://ee-eu.kobotoolbox.org/x/7V3qeDYD"
 
 md-00:
